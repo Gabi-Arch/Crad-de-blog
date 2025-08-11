@@ -1,0 +1,115 @@
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: #f7d045;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    margin: auto;
+    margin-top: 120px;
+    max-width: 365px;
+    border-radius: 20px;
+    box-shadow: 10px 10px 0px  rgb(0,0,0,1);
+    background-color: white;
+    height: 550px;
+}
+
+.imagem {
+    width: 100%;
+    padding: 15px;
+    border-radius: 8%;
+}
+
+.imagem img {
+    border-radius: 6%;
+}
+
+.learning {
+    clear: both;
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+    padding: 7px;
+    margin-top: -30px;
+    margin-left: 20px;
+    background-color: #f7d045;
+    max-height: 40px;
+    max-width: 110px;
+    border-radius: 10px;
+}
+
+.learning h2 {
+    font-size: 23px;
+    margin-left: 3px;
+}
+
+.data {
+    clear: both;
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+    margin: 0;
+    margin-top: -15px;
+    margin-left: 24px;
+}
+
+.data h3 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+}
+
+.title {
+    clear: both;
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+    margin: 0;
+    margin-top: -17px;
+    margin-left: 5px;
+    max-width: 2000px;
+    max-height: 2000px;
+}
+
+.title h1 {
+    font-size: 29px;
+    margin-left: 18px;
+    margin-top: 11px;
+}
+
+.text {
+    clear: both;
+    display: flex;
+    flex-direction: column;
+    margin-top: -17px;
+    margin-left: 24px;
+    max-width: 2000px;
+    max-height: 2000px;
+}
+
+.text p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    text-align: left;
+}
+
+.autor {
+    clear: both;
+    display: flex;
+    flex-direction: row;
+    margin-top: 1px;
+    margin-left: 24px;
+    max-width: 2000px;
+    max-height: 2000px;
+}
+
+.autor img{
+    width: 15%;
+}
+
+#autor {
+    font-size: 20px;
+    margin-left: 15px;
+    margin-top: 13px;
+}
